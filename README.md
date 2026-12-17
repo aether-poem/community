@@ -1,25 +1,26 @@
-# 白噪诗社区
+# Aether Poem Community
 
-欢迎来到白噪诗（Aether Poem）社区。这里用于项目动态、使用交流、产品反馈、研究合作与作品展示。讨论面向参与者与感兴趣的朋友；白噪诗的工具链仓库目前仍为私有，社区开放不代表代码仓库或内测服务开放。
+Welcome to the Aether Poem community. Use this space for project updates, product feedback, support, research conversations, collaboration, and sharing work. The community is public; the Aether Poem toolchain repositories and test services remain private and invitation-only. Joining this community does not grant access to them.
 
-## 选择讨论区
+## Choose a category
 
-- **Announcements**：项目动态与版本发布。仅维护者可新建公告，所有人可评论。
-- **General**：白噪诗、文学、互动叙事与 TRPG 的一般交流。
-- **Questions & Support**：工具使用、测试参与和项目材料相关问题。此区支持标记最佳回答。
-- **Ideas & Feedback**：产品建议、功能想法与体验反馈。
-- **Research & Collaboration**：研究交流、跨领域合作与共同实验。
-- **Show & Tell**：分享模组、作品、研究材料、原型与实验。
+- **Announcements** — Project news and releases. Maintainers create posts; everyone can comment.
+- **General** — Open conversation about Aether Poem, literature, interactive storytelling, and TRPGs.
+- **Questions & Support** — Questions about tools, tests, and project materials. This category supports accepted answers.
+- **Ideas & Feedback** — Product ideas, feature requests, and feedback.
+- **Research & Collaboration** — Research questions, methods, and collaboration opportunities.
+- **Show & Tell** — Modules, play reports, research materials, prototypes, and experiments.
 
-## 发帖建议
+## Before you post
 
-- 先搜索已有讨论，尽量使用清楚、具体的标题。
-- 提问时写清使用场景、版本或页面、预期结果、实际结果及复现步骤；不要贴口令、访问令牌或个人敏感信息。
-- 分享作品时标明作者、来源与许可；未经许可不要上传他人的受版权保护材料。
-- 讨论涉及具体用户、未公开测试或安全问题时，请先去除身份与凭据等敏感信息；漏洞细节请勿公开发布。
+- Search existing discussions first and use a clear, specific title.
+- For support questions, describe your context, version or page, expected and actual results, and steps to reproduce the issue.
+- Never post passwords, API keys, access tokens, private conversations, or personal information.
+- Credit creators and include source and license information when sharing work. Do not upload copyrighted material without permission.
+- Do not publicly post exploitable security details. Remove identifying information from reports about users or private tests.
 
-## 社区约定
+## Community guidelines
 
-尊重不同经验与观点，围绕问题讨论，不做人身攻击、骚扰或歧视。不要刷屏、发广告或泄露他人隐私。维护者可对违反约定、偏离主题或暴露敏感信息的内容进行编辑、隐藏或关闭。
+Treat people with respect and discuss ideas, not individuals. Harassment, discrimination, spam, advertising, and privacy violations are not welcome. Maintainers may edit, hide, or close content that violates these guidelines, exposes sensitive information, or is off-topic.
 
-本社区用于交流，不构成对功能、版本、服务可用性或合作结果的承诺。项目状态以维护者发布的公告为准。
+This community is for discussion and does not promise any feature, release date, service availability, or collaboration outcome. Project status is stated in maintainer announcements.

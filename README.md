@@ -24,3 +24,8 @@ Welcome to the Aether Poem community. Use this space for project updates, produc
 Treat people with respect and discuss ideas, not individuals. Harassment, discrimination, spam, advertising, and privacy violations are not welcome. Maintainers may edit, hide, or close content that violates these guidelines, exposes sensitive information, or is off-topic.
 
 This community is for discussion and does not promise any feature, release date, service availability, or collaboration outcome. Project status is stated in maintainer announcements.
+
+## Community documents
+
+- [How to participate](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)

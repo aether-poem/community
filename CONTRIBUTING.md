@@ -1,7 +1,11 @@
-# 参与社区
+# Participating in the Aether Poem Community
 
-感谢你来交流。请根据主题选择对应的 Discussions 分类，并先查看仓库首页的发帖建议。
+Thanks for joining us. Choose the Discussion category that best fits your topic and check the repository README before posting.
 
-提问时提供必要上下文，但请勿发布密码、API key、访问令牌、私人对话或可识别个人身份的信息。发现安全问题时不要在公开讨论中贴出可利用细节；先通过组织主页列出的联系邮箱联系维护者。
+For support questions, include enough context to reproduce the issue, such as the tool or page, version, expected behavior, actual behavior, and steps to reproduce. Never share passwords, API keys, access tokens, private conversations, or personal information.
 
-建议与反馈不等于已排期或承诺实现。维护者会根据项目方向、资源与证据决定后续处理，并尽可能在讨论中说明。
+If you discover a security issue, do not post exploitable details publicly. Contact the maintainers through the email listed on the [Aether Poem organization profile](https://github.com/aether-poem).
+
+Ideas and feedback are welcome, but they are not commitments or a promise that work is scheduled. Maintainers will consider them against the project direction, evidence, and available resources, and will explain decisions where possible.
+
+When sharing creative or research work, credit authors and provide source and license information. Do not upload copyrighted material without permission.
